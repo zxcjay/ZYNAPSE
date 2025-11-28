@@ -1,0 +1,168 @@
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 30px;
+  }
+  
+  .hero {
+    padding: 120px 30px 60px;
+  }
+  
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+  
+  .services-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .services-right {
+    justify-items: center;
+  }
+  
+  .projects-section .project-row {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .projects-section .project-media,
+  .projects-section .project-copy {
+    max-width: 100%;
+  }
+  
+  /* Portfolio page */
+  .portfolio-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  
+  .portfolio-image {
+    height: 200px;
+  }
+  
+  .portfolio-cta {
+    padding: 30px 20px;
+    margin-top: 40px;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+  
+  header {
+    padding: 10px 15px;
+    background: rgba(11, 28, 56, 0.98); /* Solid background for better readability */
+    backdrop-filter: none; /* Remove blur on mobile for better performance */
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  header .hamburger-menu {
+    display: block;
+    cursor: pointer;
+    z-index: 1001;
+  }
+  
+  /* Mobile menu styles */
+  header nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 320px;
+    height: 100vh;
+    background: #0b1c38;
+    padding: 80px 30px 30px;
+    transition: right 0.3s ease;
+    z-index: 1000;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  header nav.active {
+    right: 0;
+  }
+  
+  header nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  header nav ul li {
+    margin: 15px 0;
+    width: 100%;
+  }
+  
+  header nav ul li a {
+    display: block;
+    padding: 8px 0;
+    font-size: 16px;
+  }
+  
+  .hamburger-menu span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #fff;
+    margin: 5px 0;
+    transition: 0.3s;
+  }
+  
+  .hamburger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  
+  .hamburger-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .hamburger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+  
+  /* Mobile portrait */
+  @media (max-width: 480px) {
+    header {
+      padding: 10px 15px;
+    }
+    
+    .brand-logo {
+      height: 32px;
+      width: auto;
+    }
+    
+    .logo {
+      font-size: 18px;
+    }
+    
+    .hero-text h1 {
+      font-size: 1.8rem;
+    }
+    
+    .services-section .services-carousel .card {
+      width: 240px;
+    }
+  .testimonials-section .testimonial {
+    min-width: 240px;
+  }
+  
+  /* Portfolio page extra small */
+  .portfolio-grid {
+    gap: 12px;
+  }
+  
+  .portfolio-image {
+    height: 140px;
+  }
+  
+  .portfolio-info h3 {
+    font-size: 1rem;
+  }
+  
+  .portfolio-cta h2 {
+    font-size: 1.2rem;
+  }
+}
+}

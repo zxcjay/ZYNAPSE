@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zynapse Tech</title>
+  <link rel="icon" type="image/png" href="images/logo-trasparent.png">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/loading.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="site-preloader" class="preloader" aria-label="Loading" aria-live="polite">
+    <div class="loader" role="status" aria-label="Loading">
+      <div class="loader__bar"></div>
+      <div class="loader__bar"></div>
+      <div class="loader__bar"></div>
+      <div class="loader__bar"></div>
+      <div class="loader__bar"></div>
+      <div class="loader__ball"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <img src="images/logo-trasparent.png" alt="Zynapse Tech logo" class="brand-logo">
+      <div class="logo">Zynapsetech</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="html/about.html">About</a></li>
+        <li><a href="html/services.html">IT Solutions</a></li>
+        <li><a href="html/portfolio.html">Portfolio</a></li>
+        <li><a href="html/blog.html">Blogs</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="contact-info">
+      <span>zynapsecorp@gmail.com</span> /
+      <span>0950 638 5171</span>
+    </div>
+  </header>
+  <section class="hero flashlight">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-text">
+      <p class="subtitle">WE ARE THE BEST</p>
+      <h1>Best IT Services Provider<br /> For Your Business</h1>
+      <p class="desc">
+        We deliver professional IT solutions to help your company grow, secure,
+        and innovate in the digital world.
+      </p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn-primary">Free Quote</a>
+        <a href="https://www.youtube.com/" class="btn-secondary" target="_blank" rel="noopener noreferrer">▶ Watch
+          Video</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero.png" alt="IT professional">
+    </div>
+  </section>
+
+  <!-- Our Services (3D Carousel) -->
+  <section class="section services-section">
+    <div class="container">
+      <h2>Our Services</h2>
+      <p class="lead">From web experiences to secure business systems, we deliver end‑to‑end IT solutions.</p>
+
+      <div class="services-layout">
+        <div class="services-left">
+          <div class="service-copy">
+            <span class="eyebrow">Featured Service</span>
+            <h3 class="service-title">Website Development</h3>
+            <p class="service-desc">High‑performance websites tailored to your brand and goals.</p>
+            <button type="button" class="btn-primary service-cta">Learn More</button>
+          </div>
+        </div>
+        <div class="services-right">
+          <div class="services-carousel" aria-label="Services carousel">
+            <div class="carousel-track">
+              <div class="carousel-item"
+                data-bg="linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.45)), url('images/webdep.png') center/100% 100% no-repeat"
+                data-title="Website Development" data-desc="High‑performance websites tailored to your brand and goals."
+                data-long="We craft visually engaging, mobile-responsive websites optimized for speed, SEO, and user experience. From corporate portfolios to full e-commerce platforms, we ensure your site reflects your brand and drives results.">
+                <div class="card">
+                  <div class="icon">🖥️</div>
+                  <h3>Website Development</h3>
+                  <p>High‑performance websites tailored to your brand and goals.</p>
+                </div>
+              </div>
+              <div class="carousel-item"
+                data-bg="linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.45)), url('images/systemdep.png') center/100% 100% no-repeat"
+                data-title="System Development"
+                data-desc="Custom applications that streamline your business operations."
+                data-long="We design and build custom systems that automate workflows, manage data efficiently, and streamline your operations. Every system is secure, scalable, and built around your specific business needs.">
+                <div class="card">
+                  <div class="icon">🧠</div>
+                  <h3>System Development</h3>
+                  <p>Custom applications that streamline your business operations.</p>
+                  <div class="card-details" aria-hidden="true">
+                    <div class="details-header">
+                      <h4>System Development</h4>
+                      <button class="details-close" aria-label="Close details">×</button>
+                    </div>
+                    <p class="details-text">We design and build custom systems that automate workflows, manage data
+                      efficiently, and streamline your operations. Every system is secure, scalable, and built around
+                      your specific business needs.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item"
+                data-bg="linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.45)), url('images/webhost.png') center/100% 100% no-repeat"
+                data-title="Web Hosting" data-desc="Reliable and secure hosting solutions with 99.9% uptime."
+                data-long="Reliable and secure hosting solutions with 99.9% uptime, daily backups, and 24/7 support. Choose a hosting plan that grows with your business — fast, scalable, and always online.">
+                <div class="card">
+                  <div class="icon">🌐</div>
+                  <h3>Web Hosting</h3>
+                  <p>Reliable and secure hosting solutions with 99.9% uptime.</p>
+                </div>
+              </div>
+              <div class="carousel-item"
+                data-bg="linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.45)), url('images/websetup.png') center/100% 100% no-repeat"
+                data-title="Network Setup" data-desc="End-to-end network solutions for your business."
+                data-long="End-to-end network solutions — from planning and installation to security and maintenance. We deliver stable, high-speed connectivity that keeps your team connected and productive.">
+                <div class="card">
+                  <div class="icon">🔌</div>
+                  <h3>Network Setup</h3>
+                  <p>End-to-end network solutions for your business.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous service">‹</button>
+            <button class="carousel-btn next" aria-label="Next service">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Projects -->
+  <section class="section projects-section">
+    <div class="container">
+      <h2>Recent Projects</h2>
+      <p class="lead">A snapshot of the solutions we’ve built for growing businesses.</p>
+      <div class="projects-list">
+        <!-- Row 1: image left, text right -->
+        <article class="project-row">
+          <div class="project-media">
+            <img src="images/website.jpg" alt="Project sample 1">
+          </div>
+          <div class="project-copy">
+            <h3>Website Development</h3>
+            <p>High‑quality website implementation focused on performance, accessibility, and responsive design.</p>
+          </div>
+        </article>
+
+        <!-- Row 2: image right, text left -->
+        <article class="project-row">
+          <div class="project-media">
+            <img src="images/webhost.png" alt="Project sample 2">
+          </div>
+          <div class="project-copy">
+            <h3>System Development</h3>
+            <p>Custom system development delivering robust workflows, admin tools, and data security.</p>
+          </div>
+        </article>
+
+        <!-- Row 3: same as Row 1 (image left) -->
+        <article class="project-row">
+          <div class="project-media">
+            <img src="images/network-setup.jpg" alt="Project sample 3">
+          </div>
+          <div class="project-copy">
+            <h3>Network Setup</h3>
+            <p>End‑to‑end hosting and network setup with monitoring and backups for reliability.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <h2>What Clients Say</h2>
+      <div class="testimonials scroller" aria-label="Client testimonials">
+        <div class="testimonials-track">
+          <!-- Originals -->
+          <div class="testimonial">
+            <p>“Zynapse Tech built our system in record time — highly recommended!”</p>
+            <div class="author">— Maria S., COO</div>
+          </div>
+          <div class="testimonial">
+            <p>“Professional, responsive, and the quality is outstanding.”</p>
+            <div class="author">— David R., Founder</div>
+          </div>
+          <div class="testimonial">
+            <p>“Our new site loads fast and converts better than ever.”</p>
+            <div class="author">— Aisha K., Marketing Lead</div>
+          </div>
+          <!-- Duplicates for seamless loop -->
+          <div class="testimonial">
+            <p>“Zynapse Tech built our system in record time — highly recommended!”</p>
+            <div class="author">— Maria S., COO</div>
+          </div>
+          <div class="testimonial">
+            <p>“Professional, responsive, and the quality is outstanding.”</p>
+            <div class="author">— David R., Founder</div>
+          </div>
+          <div class="testimonial">
+            <p>“Our new site loads fast and converts better than ever.”</p>
+            <div class="author">— Aisha K., Marketing Lead</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Final Call-to-Action -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="cta-final">
+        <h1>Contact Us</h1>
+        <p class="lead">Ready to start your next project? Get in touch with us today.</p>
+        <button class="btn-primary contact-toggle" aria-expanded="false" aria-controls="contact-form-panel">Get In
+          Touch</button>
+
+        <!-- Expandable contact form panel -->
+        <div id="contact-form-panel" class="contact-form-panel" aria-hidden="true">
+          <div class="contact-layout">
+            <div class="contact-info-section">
+              <h2>Get In Touch</h2>
+              <div class="contact-item">
+                <h3>Email</h3>
+                <p><a href="mailto:zynapsecorp@gmail.com">zynapsecorp@gmail.com</a></p>
+              </div>
+              <div class="contact-item">
+                <h3>Phone</h3>
+                <p><a href="tel:+639506385171">(+63) 0950 638 5171</a></p>
+              </div>
+              <div class="contact-item">
+                <h3>Address</h3>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=123+Tech+Avenue+Manila+Philippines"
+                    target="_blank" rel="noopener noreferrer">123 Tech Avenue<br>Manila, Philippines</a></p>
+              </div>
+              <div class="contact-item">
+                <h3>Business Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-form-section">
+              <form id="contactForm" class="contact-form" onsubmit="return false;">
+                <div class="form-row">
+                  <label for="name">Name *</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-row">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-row">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" />
+                </div>
+                <div class="form-row">
+                  <label for="service">Service Interested In</label>
+                  <select id="service" name="service">
+                    <option value="">Select a service</option>
+                    <option value="web-development">Web Development</option>
+                    <option value="system-development">System Development</option>
+                    <option value="web-hosting">Web Hosting</option>
+                    <option value="cybersecurity">Cybersecurity</option>
+                    <option value="network-setup">Network Setup</option>
+                    <option value="mobile-app">Mobile App Development</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" rows="5" required
+                    placeholder="Tell us about your project..."></textarea>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn-primary">Send Message</button>
+                  <button type="button" class="btn-secondary contact-cancel">Cancel</button>
+                </div>
+                <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+        <!-- Modal shown after submit -->
+        <div id="wait-modal" class="wait-modal" aria-hidden="true" hidden>
+          <div class="wait-box" role="dialog" aria-live="polite" aria-label="Please wait">
+            <div class="spinner" aria-hidden="true"></div>
+            <div class="wait-text">Please wait for response…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reveal on scroll: Services (cards + text) -->
+  <script>
+    (function () {
+      const section = document.querySelector('.services-section');
+      if (!section) return;
+
+      const targets = Array.from(section.querySelectorAll(
+        'h2,\
+         p.lead,\
+         .service-copy .eyebrow,\
+         .service-copy .service-title,\
+         .service-copy .service-desc,\
+         .service-copy .service-cta,\
+         .card'
+      ));
+      if (!targets.length) return;
+
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) {
+        targets.forEach(el => el.classList.add('reveal-in'));
+        return;
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            if (el.classList && el.classList.contains('card')) {
+              // Determine side: left or right
+              const inLeft = !!el.closest('.services-left');
+              el.classList.add(inLeft ? 'reveal-left' : 'reveal-right');
+            } else {
+              el.classList.add('reveal-in');
+            }
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.01, rootMargin: '0px 0px -5% 0px' });
+
+      // Gate: start observing children only when the section enters the viewport
+      const gate = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            targets.forEach(el => io.observe(el));
+            gate.unobserve(section);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+
+      gate.observe(section);
+    })();
+  </script>
+
+  <!-- Flashlight spotlight controller for hero -->
+  <script>
+    (function () {
+      const hero = document.querySelector('.hero.flashlight');
+      if (!hero) return;
+      function move(e) {
+        const rect = hero.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        hero.style.setProperty('--fx', x + 'px');
+        hero.style.setProperty('--fy', y + 'px');
+      }
+      hero.addEventListener('mousemove', move);
+      hero.addEventListener('touchmove', (e) => {
+        const t = e.touches[0];
+        if (!t) return;
+        move({ clientX: t.clientX, clientY: t.clientY });
+      }, { passive: true });
+      function hide() {
+        hero.style.setProperty('--fx', '-9999px');
+        hero.style.setProperty('--fy', '-9999px');
+      }
+      hero.addEventListener('mouseleave', hide);
+      hero.addEventListener('touchend', hide);
+      hero.addEventListener('touchcancel', hide);
+    })();
+  </script>
+
+  <!-- Always start at top on refresh/navigation back -->
+  <script>
+    (function () {
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+      }
+      // On initial load
+      window.scrollTo(0, 0);
+      // When returning from bfcache (back/forward)
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) window.scrollTo(0, 0);
+      });
+    })();
+  </script>
+
+  <!-- Reveal on scroll: Recent Projects images (directional) + text (fade down) -->
+  <script>
+    (function () {
+      const section = document.querySelector('.projects-section');
+      if (!section) return;
+
+      const imgs = Array.from(section.querySelectorAll('.project-media img'));
+      const texts = Array.from(section.querySelectorAll('.project-copy > *'));
+      if (!imgs.length && !texts.length) return;
+
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) {
+        imgs.forEach(img => img.classList.add('reveal-right'));
+        texts.forEach(t => t.classList.add('reveal-in'));
+        return;
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            if (el.tagName === 'IMG') {
+              const row = el.closest('.project-row');
+              // even rows in markup are right-aligned images per CSS (row-reverse), animate from right
+              const isEven = row && Array.from(row.parentElement.children).indexOf(row) % 2 === 1;
+              el.classList.add(isEven ? 'reveal-right' : 'reveal-left');
+            } else {
+              el.classList.add('reveal-in');
+            }
+            io.unobserve(el);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+
+      // Gate: start observing only when section is visible
+      const gate = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            imgs.forEach(img => io.observe(img));
+            texts.forEach(t => io.observe(t));
+            gate.unobserve(section);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+
+      gate.observe(section);
+    })();
+  </script>
+
+  <!-- 3D Carousel logic for Services -->
+  <script>
+    (function () {
+      const section = document.querySelector('.services-section');
+      if (!section) return;
+      const track = section.querySelector('.carousel-track');
+      const items = Array.from(section.querySelectorAll('.carousel-item'));
+      const titleEl = section.querySelector('.service-title');
+      const descEl = section.querySelector('.service-desc');
+      const prevBtn = section.querySelector('.carousel-btn.prev');
+      const nextBtn = section.querySelector('.carousel-btn.next');
+      if (!track || items.length === 0) return;
+
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const n = items.length;
+      const step = 360 / n;
+      let angle = 0;
+      let radius = 420; // distance from center
+
+      function layout() {
+        const w = Math.max(section.clientWidth, window.innerWidth);
+        // widen spread based on viewport, within sensible bounds
+        radius = Math.max(360, Math.min(720, w * 0.36));
+        items.forEach((item, i) => {
+          const a = (step * i + angle) * Math.PI / 180;
+          const zIndex = Math.round(1000 + Math.cos(a) * 100);
+          item.style.transform = `translate(-50%, -50%) rotateY(${step * i + angle}deg) translateZ(${radius}px)`;
+          item.style.zIndex = zIndex;
+          item.style.opacity = 1; // visible once laid out
+        });
+        track.style.transform = `translate(-50%, -50%) translateZ(${-radius}px)`; // keep center in view
+
+        // determine active (closest to 0deg at front)
+        let bestIdx = 0, bestScore = Infinity;
+        items.forEach((item, i) => {
+          let a = (step * i + angle) % 360;
+          if (a > 180) a -= 360; // normalize to [-180,180]
+          const score = Math.abs(a);
+          if (score < bestScore) { bestScore = score; bestIdx = i; }
+        });
+        items.forEach((item, i) => item.classList.toggle('active', i === bestIdx));
+        const active = items[bestIdx];
+        const bg = active.dataset.bg || 'transparent';
+        // Apply via CSS variable and as inline background for broader compatibility
+        section.style.setProperty('--services-bg', bg);
+        section.style.background = bg;
+        if (titleEl) titleEl.textContent = active.dataset.title || '';
+        if (descEl) descEl.textContent = active.dataset.desc || '';
+      }
+
+      function rotate(dir) { angle += dir * step; layout(); }
+
+      // Initial
+      items.forEach(el => el.style.opacity = 0);
+      layout();
+
+      // Controls
+      prevBtn && prevBtn.addEventListener('click', () => rotate(-1));
+      nextBtn && nextBtn.addEventListener('click', () => rotate(1));
+
+      // Autoplay (guard against multiple intervals stacking)
+      let timer = null;
+      function start() {
+        if (reduce) return;
+        if (timer) return; // already running
+        timer = setInterval(() => rotate(1), 3000);
+      }
+      function stop() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+      section.addEventListener('mouseenter', stop);
+      section.addEventListener('mouseleave', start);
+      start();
+
+      // Relayout on resize
+      window.addEventListener('resize', layout);
+    })();
+  </script>
+
+  <!-- Services: Focus and expand the active card at center (System Development) -->
+  <script>
+    (function () {
+      const section = document.querySelector('.services-section');
+      if (!section) return;
+      const learnMoreBtn = section.querySelector('.service-cta');
+      const track = section.querySelector('.carousel-track');
+      const items = Array.from(section.querySelectorAll('.carousel-item'));
+      const prevBtn = section.querySelector('.carousel-btn.prev');
+      const nextBtn = section.querySelector('.carousel-btn.next');
+
+      function getActiveItem() { return items.find(i => i.classList.contains('active')); }
+
+      // Build a centered focus overlay using the active card data
+      function openFocus() {
+        // Prevent duplicate overlays
+        if (document.querySelector('.service-focus-overlay')) return;
+        const active = getActiveItem();
+        if (!active) return;
+        const title = active.dataset.title || '';
+        const short = active.dataset.desc || '';
+        const long = active.dataset.long || short;
+        // Create overlay
+        const overlay = document.createElement('div');
+        overlay.className = 'service-focus-overlay';
+        overlay.setAttribute('role', 'dialog');
+        overlay.setAttribute('aria-modal', 'true');
+        overlay.innerHTML = `
+          <div class="service-focus-backdrop" data-close></div>
+          <div class="service-focus-card" role="document">
+            <button class="focus-close" aria-label="Close">×</button>
+            <div class="focus-header">
+              <h3 class="focus-title">${title}</h3>
+            </div>
+            <div class="focus-body">
+              <p class="focus-desc">${long}</p>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(overlay);
+        document.documentElement.classList.add('no-snap');
+        document.body.classList.add('no-snap');
+        // Pause carousel autoplay
+        section.dispatchEvent(new Event('mouseenter'));
+
+        const cleanup = () => {
+          overlay.classList.remove('show');
+          setTimeout(() => {
+            overlay.remove();
+            document.documentElement.classList.remove('no-snap');
+            document.body.classList.remove('no-snap');
+            // Resume carousel autoplay
+            section.dispatchEvent(new Event('mouseleave'));
+          }, 180);
+        };
+        // Show
+        requestAnimationFrame(() => overlay.classList.add('show'));
+        // Close handlers
+        overlay.addEventListener('click', (e) => { if (e.target.hasAttribute('data-close')) cleanup(); });
+        overlay.querySelector('.focus-close').addEventListener('click', cleanup);
+        window.addEventListener('keydown', function onEsc(e) { if (e.key === 'Escape') { window.removeEventListener('keydown', onEsc); cleanup(); } });
+      }
+
+      // Helper functions kept if we want to programmatically rotate later
+      function indexOfTitle(title) { return items.findIndex(i => (i.dataset.title || '').trim() === title); }
+      function indexOfActive() { return items.findIndex(i => i.classList.contains('active')); }
+
+      // (Removed direct Learn More handler to avoid double invocation)
+
+      // Delegate Learn More (safety)
+      section.addEventListener('click', (e) => {
+        const learn = e.target.closest('.service-cta');
+        if (learn) { e.preventDefault(); openFocus(); return; }
+      });
+
+      // If user navigates the carousel, any previous center focus is modal-based so nothing to close here
+      const controls = section.querySelectorAll('.carousel-btn');
+      controls.forEach(btn => btn.addEventListener('click', () => { }));
+
+      // No need to observe for class changes now
+    })();
+  </script>
+
+  <!-- CTA: expand/collapse Contact form -->
+  <script>
+    (function () {
+      const cta = document.querySelector('.cta-final');
+      if (!cta) return;
+      const toggle = cta.querySelector('.contact-toggle');
+      const panel = cta.querySelector('#contact-form-panel');
+      const cancel = cta.querySelector('.contact-cancel');
+      const form = cta.querySelector('.contact-form');
+      const modal = cta.querySelector('#wait-modal');
+      if (!toggle || !panel) return;
+
+      // Smooth scroll helper with controllable duration
+      function smoothScrollTo(y, duration = 1400) {
+        const start = window.pageYOffset;
+        const distance = y - start;
+        const startTime = performance.now();
+        const ease = (t) => (t < 0.5) ? (2 * t * t) : (1 - Math.pow(-2 * t + 2, 2) / 2);
+        function step(now) {
+          const elapsed = now - startTime;
+          const t = Math.min(1, elapsed / duration);
+          window.scrollTo(0, start + distance * ease(t));
+          if (t < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      function openPanel() {
+        cta.classList.add('expanded');
+        toggle.setAttribute('aria-expanded', 'true');
+        panel.setAttribute('aria-hidden', 'false');
+        const firstField = panel.querySelector('input, textarea, button');
+        firstField && firstField.focus();
+        const target = document.getElementById('contact');
+        if (target) {
+          const y = target.getBoundingClientRect().top + window.pageYOffset;
+          smoothScrollTo(y, 1400);
+        }
+      }
+      function closePanel() {
+        cta.classList.remove('expanded');
+        toggle.setAttribute('aria-expanded', 'false');
+        panel.setAttribute('aria-hidden', 'true');
+        toggle.focus();
+      }
+
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        cta.classList.contains('expanded') ? closePanel() : openPanel();
+      });
+      cancel && cancel.addEventListener('click', closePanel);
+      cta.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
+
+      // Smooth scroll for any link to #contact and open the panel
+      const contactLinks = document.querySelectorAll('a[href="#contact"]');
+      contactLinks.forEach(link => link.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (!cta.classList.contains('expanded')) openPanel();
+        const target = document.getElementById('contact');
+        if (target) {
+          const y = target.getBoundingClientRect().top + window.pageYOffset;
+          smoothScrollTo(y, 1400);
+        }
+      }));
+
+      // Open the contact panel when visiting with #contact or when hash changes
+      const openIfHash = () => {
+        if (location.hash === '#contact') {
+          if (!cta.classList.contains('expanded')) openPanel();
+          const target = document.getElementById('contact');
+          if (target) {
+            const y = target.getBoundingClientRect().top + window.pageYOffset;
+            smoothScrollTo(y, 1400);
+          }
+        }
+      };
+      openIfHash();
+      window.addEventListener('hashchange', openIfHash);
+
+      // Submit: send to backend, keep existing animations + modal
+      if (form) {
+        let submitResult = null; // null = pending/not started, true/false = success
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          submitResult = null;
+          // Kick off request
+          const fd = new FormData(form);
+          fetch('backend/submit_contact.php', { method: 'POST', body: fd })
+            .then(r => r.json())
+            .then(data => { submitResult = !!data.ok; })
+            .catch(() => { submitResult = false; });
+          // Start fold animation immediately
+          form.classList.remove('is-blowing');
+          form.classList.add('is-folding');
+        });
+        form.addEventListener('animationend', (e) => {
+          if (e.animationName === 'foldUp') {
+            form.classList.remove('is-folding');
+            form.classList.add('is-blowing');
+          } else if (e.animationName === 'blowRight') {
+            // Show wait modal while request completes (or at least a moment)
+            if (modal) {
+              modal.hidden = false; modal.setAttribute('aria-hidden', 'false');
+              requestAnimationFrame(() => modal.classList.add('show'));
+            }
+            const proceed = () => {
+              // Keep panel open to show success message
+              // Hide modal after a bit
+              setTimeout(() => {
+                if (modal) {
+                  modal.classList.remove('show');
+                  modal.setAttribute('aria-hidden', 'true');
+                  modal.hidden = true;
+                }
+                // Reset form animation classes
+                form.classList.remove('is-blowing');
+                // Simple feedback for errors only
+                if (submitResult === false) {
+                  alert('Failed to send. Please try again later.');
+                }
+                // Don't reset form here - let form-validation.js handle success display
+              }, 800);
+            };
+            // Wait up to 1.2s for animation, then up to 2s for request to settle
+            const start = Date.now();
+            const waitForResult = () => {
+              if (submitResult !== null || Date.now() - start > 2000) {
+                proceed();
+              } else {
+                requestAnimationFrame(waitForResult);
+              }
+            };
+            setTimeout(waitForResult, 1200);
+          }
+        });
+      }
+    })();
+  </script>
+
+  <!-- Footer Include -->
+  <div id="footer-placeholder"></div>
+  <script>
+    fetch('components/footer.html')
+      .then(r => r.text())
+      .then(html => {
+        document.getElementById('footer-placeholder').outerHTML = html;
+        // Ensure footer scripts have executed
+        console.log('Footer loaded on index.html');
+      })
+      .catch(console.error);
+  </script>
+
+  <!-- Hide preloader after page load -->
+  <script>
+    (function () {
+      const pre = document.getElementById('site-preloader');
+      if (!pre) return;
+      function hide() {
+        pre.classList.add('is-hidden');
+        pre.addEventListener('transitionend', () => pre.remove(), { once: true });
+      }
+      // Fixed duration: hide after exactly 3 seconds
+      setTimeout(hide, 3000);
+    })();
+  </script>
+
+  <!-- Hamburger Menu Functionality -->
+  <script>
+    (function () {
+      const hamburger = document.querySelector('.hamburger-menu');
+      const nav = document.querySelector('header nav');
+      const navLinks = document.querySelectorAll('header nav ul li a:not(.has-submenu > a)');
+      const submenuParents = document.querySelectorAll('header nav ul li.has-submenu');
+
+      if (hamburger && nav) {
+        // Toggle menu
+        hamburger.addEventListener('click', () => {
+          hamburger.classList.toggle('active');
+          nav.classList.toggle('active');
+          document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+        });
+
+        // Handle submenu toggle on mobile
+        submenuParents.forEach(parent => {
+          const link = parent.querySelector('a');
+          link.addEventListener('click', (e) => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              parent.classList.toggle('open');
+            }
+          });
+        });
+
+        // Close menu when clicking nav links
+        navLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            nav.classList.remove('active');
+            document.body.style.overflow = '';
+            submenuParents.forEach(parent => parent.classList.remove('open'));
+          });
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+          if (!hamburger.contains(e.target) && !nav.contains(e.target)) {
+            hamburger.classList.remove('active');
+            nav.classList.remove('active');
+            document.body.style.overflow = '';
+            submenuParents.forEach(parent => parent.classList.remove('open'));
+          }
+        });
+
+        // Close menu on escape key
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && nav.classList.contains('active')) {
+            hamburger.classList.remove('active');
+            nav.classList.remove('active');
+            document.body.style.overflow = '';
+            submenuParents.forEach(parent => parent.classList.remove('open'));
+          }
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 768) {
+            hamburger.classList.remove('active');
+            nav.classList.remove('active');
+            document.body.style.overflow = '';
+            submenuParents.forEach(parent => parent.classList.remove('open'));
+          }
+        });
+      }
+    })();
+  </script>
+
+  <!-- Contact Form Validation and Submission -->
+  <script src="js/form-validation.js"></script>
+
+  <!-- Ensure scrollbar is visible -->
+  <script>
+    // Reset body overflow to ensure scrollbar is visible
+    document.body.style.overflow = '';
+    document.body.style.overflowY = 'auto';
+    document.body.style.overflowX = 'hidden';
+  </script>
+
+</body>
+
+</html>
